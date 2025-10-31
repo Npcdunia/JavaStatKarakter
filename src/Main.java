@@ -8,6 +8,7 @@ public class Main {
         DataKarakter database = new DataKarakter();
 
         int pilihan = getPilihan(database, input);
+        int haha = getPilihan(database, input);
 
         System.out.println("============== Game =============");
         System.out.println("\n=================================");
